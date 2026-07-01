@@ -1,0 +1,32 @@
+# VCS / IDE
+.git
+.gitignore
+.vscode
+*.code-workspace
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# venv
+.venv/
+venv/
+
+# OS files
+.DS_Store
+
+# Data temp / outputs
+reports/
+*.zip
+
+# Big raw data (opsional—kalau mau mount saja)
+data/raw/
+
+# Cache wheels (builder layer already has them)
+wheels/
